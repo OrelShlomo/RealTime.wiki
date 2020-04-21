@@ -1,1 +1,0 @@
-![](https://sites.google.com/view/usecaseexample/%D7%91%D7%99%D7%AA
