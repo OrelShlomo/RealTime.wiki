@@ -1,1 +1,0 @@
-![](file:///C:/Users/orel/Downloads/Untitled%20Document%20(2).jpg)
