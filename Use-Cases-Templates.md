@@ -51,27 +51,27 @@
         </tr>
         <tr>
             <td ><b>Brief Description<b></td>
-            <td >??</td>
+            <td >The jobseeker will enter his username and password and press submit in order to enter his account</td>
         </tr>
         <tr>
             <td ><b>Actors<b></td>
-            <td >??</td>
+            <td >The jobseeker</td>
         </tr>
         <tr>
             <td ><b>Preconditions<b></td>
-            <td >??</td>
+            <td >The jobseeker must have an account</td>
         </tr>
         <tr>
             <td ><b>Basic Flow<b></td>
-            <td >A → B → C → D</td>
+            <td >The jobseeker will enter his username and password → press submit → the system will enter him to his account</td>
         </tr>
         <tr>
             <td ><b>Alternate Flows<b></td>
-            <td >??</td>
+            <td >The jobseeker will enter wrong username and password → press submit → the system will tell him to try again</td>
         </tr>
         <tr>
             <td ><b>Post Conditions<b></td>
-            <td >??</td>
+            <td >the system will enter him to his account</td>
         </tr>
     </tbody>
 </table>
