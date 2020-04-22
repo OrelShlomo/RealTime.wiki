@@ -47,7 +47,7 @@
     <tbody>
         <tr>
             <td ><b>Name<b></td>
-            <td >Sign in</td>
+            <td >Log in in</td>
         </tr>
         <tr>
             <td ><b>Brief Description<b></td>
