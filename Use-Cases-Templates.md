@@ -13,27 +13,27 @@
         </tr>
         <tr>
             <td ><b>Brief Description<b></td>
-            <td >??</td>
+            <td >Jobseekers will fill in their details and submit a request for approval</td>
         </tr>
         <tr>
             <td ><b>Actors<b></td>
-            <td >??</td>
+            <td >The jobseekers</td>
         </tr>
         <tr>
             <td ><b>Preconditions<b></td>
-            <td >??</td>
+            <td >Non</td>
         </tr>
         <tr>
             <td ><b>Basic Flow<b></td>
-            <td >A → B → C → D</td>
+            <td >The jobseeker will fill in his details → press submit</td>
         </tr>
         <tr>
             <td ><b>Alternate Flows<b></td>
-            <td >??</td>
+            <td >Non</td>
         </tr>
         <tr>
             <td ><b>Post Conditions<b></td>
-            <td >??</td>
+            <td >His registration request will enter the waiting list in the database</td>
         </tr>
     </tbody>
 </table>
