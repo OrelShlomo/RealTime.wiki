@@ -236,34 +236,35 @@
     <tbody>
         <tr>
             <td ><b>Name<b></td>
-            <td >Sign Up</td>
+            <td >Post A Job</td>
         </tr>
         <tr>
             <td ><b>Brief Description<b></td>
-            <td >??</td>
+            <td >The employer will post a new job offer</td>
         </tr>
         <tr>
             <td ><b>Actors<b></td>
-            <td >??</td>
+            <td >Employer, Admin</td>
         </tr>
         <tr>
             <td ><b>Preconditions<b></td>
-            <td >??</td>
+            <td >Non</td>
         </tr>
         <tr>
             <td ><b>Basic Flow<b></td>
-            <td >A → B → C → D</td>
+            <td >Employer post a new job → the admin will be notified of the new posted job → the admin will approved the job → the job will be displayed on the appropriate page → the employer will get an approval email</td>
         </tr>
         <tr>
             <td ><b>Alternate Flows<b></td>
-            <td >??</td>
+            <td >Employer post a new job → the admin will be notified of the new posted job → the admin will denied the job → the employer will get an email with the reason for denying </td>
         </tr>
         <tr>
             <td ><b>Post Conditions<b></td>
-            <td >??</td>
+            <td >The new job will be displayed on the appropriate page and will be saved to the database</td>
         </tr>
     </tbody>
 </table>
+
 
 ## Admin
 <table>
