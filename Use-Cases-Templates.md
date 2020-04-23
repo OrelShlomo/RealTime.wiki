@@ -351,19 +351,19 @@
     <tbody>
         <tr>
             <td ><b>Name<b></td>
-            <td >Sign Up</td>
+            <td >Manage Users</td>
         </tr>
         <tr>
             <td ><b>Brief Description<b></td>
-            <td >??</td>
+            <td >Adding, removing and editing users and all of their features</td>
         </tr>
         <tr>
             <td ><b>Actors<b></td>
-            <td >??</td>
+            <td >Admin</td>
         </tr>
         <tr>
             <td ><b>Preconditions<b></td>
-            <td >??</td>
+            <td >Admin must be logged-in</td>
         </tr>
         <tr>
             <td ><b>Basic Flow<b></td>
@@ -371,11 +371,11 @@
         </tr>
         <tr>
             <td ><b>Alternate Flows<b></td>
-            <td >??</td>
+            <td >Non</td>
         </tr>
         <tr>
             <td ><b>Post Conditions<b></td>
-            <td >??</td>
+            <td >The data will be saved in the database</td>
         </tr>
     </tbody>
 </table>
