@@ -89,7 +89,7 @@
         </tr>
         <tr>
             <td ><b>Brief Description<b></td>
-            <td >The jobseeker will enter a page with jobs offers, and will be able to apply for the job he wants, his application will transfer to the employer</td>
+            <td >The jobseeker will enter a page with jobs offers, each job will have specific details about it</td>
         </tr>
         <tr>
             <td ><b>Actors<b></td>
@@ -101,15 +101,15 @@
         </tr>
         <tr>
             <td ><b>Basic Flow<b></td>
-            <td >The jobseeker finds a job offer that he likes to apply>press apply>get to a page to insert details and fill them as required and press submit>the details will transfer to the employer and the jobseeker gets to a screen with success message</td>
+            <td >The jobseeker enter ‘Search for a job’ page>he will roll up and down to search for job that fits him>press Apply to the job he wants</td>
         </tr>
         <tr>
             <td ><b>Alternate Flows<b></td>
-            <td >The jobseeker inserts wrong/incomplete details and press submit>he will return to the same page with notes which fields he needs to fix</td>
+            <td >Non</td>
         </tr>
         <tr>
             <td ><b>Post Conditions<b></td>
-            <td >The job seeker will return to the search for a job page, *and the job status will be saved </td>
+            <td >The jobseeker will enter to ‘apply for a job’ page</td>
         </tr>
     </tbody>
 </table>
@@ -122,31 +122,33 @@
     <tbody>
         <tr>
             <td ><b>Name<b></td>
-            <td >Sign Up</td>
+            <td >Apply For A Job</td>
         </tr>
         <tr>
             <td ><b>Brief Description<b></td>
-            <td >??</td>
+            <td >The jobseeker will enter a page of the job application he chose, in this page he will have to fill his personal relevant details and apply for the job, his application will transfer to the employer.</td>
         </tr>
         <tr>
             <td ><b>Actors<b></td>
-            <td >??</td>
+            <td >The Jobseeker</td>
         </tr>
         <tr>
             <td ><b>Preconditions<b></td>
-            <td >??</td>
+            <td >The jobseeker chose the specific at ‘search for job’ page </td>
         </tr>
         <tr>
             <td ><b>Basic Flow<b></td>
-            <td >A → B → C → D</td>
+            <td >The jobseeker get to a page to insert details and fill them as required and press submit>the details will transfer to the employer and the jobseeker gets to a screen with success message</td>
         </tr>
         <tr>
             <td ><b>Alternate Flows<b></td>
-            <td >??</td>
+            <td >1. The jobseeker inserts wrong/incomplete details and press submit>he will   return to the same page with notes which fields he needs to fix
+2. the jobseeker click back to previous page and so it does
+</td>
         </tr>
         <tr>
             <td ><b>Post Conditions<b></td>
-            <td >??</td>
+            <td >The job seeker will return to the search for a job page, and the job status will be saved in his account</td>
         </tr>
     </tbody>
 </table>
@@ -159,31 +161,33 @@
     <tbody>
         <tr>
             <td ><b>Name<b></td>
-            <td >Sign Up</td>
+            <td >Watch Job Application</td>
         </tr>
         <tr>
             <td ><b>Brief Description<b></td>
-            <td >??</td>
+            <td >The jobseeker can watch and manage the job applications that he applied.
+He can cancel the application or see its status.
+</td>
         </tr>
         <tr>
             <td ><b>Actors<b></td>
-            <td >??</td>
+            <td >Jobseeker</td>
         </tr>
         <tr>
             <td ><b>Preconditions<b></td>
-            <td >??</td>
+            <td >The jobseeker applied for at least one job application</td>
         </tr>
         <tr>
             <td ><b>Basic Flow<b></td>
-            <td >A → B → C → D</td>
+            <td >The jobseeker click on the main page ‘watch job applications’ > he click the specific job he wants to watch from the list of his applications >he able to see all the details, if he click ‘cancel application’ he will no longer will be applied for this job, and the employer will receive a message about it.</td>
         </tr>
         <tr>
             <td ><b>Alternate Flows<b></td>
-            <td >??</td>
+            <td >The jobseeker just wants to see the application status, and click ‘back to main page’ to return to the main page.</td>
         </tr>
         <tr>
             <td ><b>Post Conditions<b></td>
-            <td >??</td>
+            <td >If he canceled the application, then the employer will get the message</td>
         </tr>
     </tbody>
 </table>
