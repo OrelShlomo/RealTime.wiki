@@ -275,31 +275,31 @@
     <tbody>
         <tr>
             <td ><b>Name<b></td>
-            <td >Sign Up</td>
+            <td >Log In</td>
         </tr>
         <tr>
             <td ><b>Brief Description<b></td>
-            <td >??</td>
+            <td >The admin will enter his username and password and press the 'Submit' button in order to log in</td>
         </tr>
         <tr>
             <td ><b>Actors<b></td>
-            <td >??</td>
+            <td >Admin</td>
         </tr>
         <tr>
             <td ><b>Preconditions<b></td>
-            <td >??</td>
+            <td >The admin must have an account</td>
         </tr>
         <tr>
             <td ><b>Basic Flow<b></td>
-            <td >A → B → C → D</td>
+            <td >The admin will enter his username and password → press 'Submit' → validation → entering the admin panel</td>
         </tr>
         <tr>
             <td ><b>Alternate Flows<b></td>
-            <td >??</td>
+            <td >Username/password not valid → error massage</td>
         </tr>
         <tr>
             <td ><b>Post Conditions<b></td>
-            <td >??</td>
+            <td >The admin logged-in to his panel successfully </td>
         </tr>
     </tbody>
 </table>
@@ -313,19 +313,19 @@
     <tbody>
         <tr>
             <td ><b>Name<b></td>
-            <td >Sign Up</td>
+            <td >Manage Jobs</td>
         </tr>
         <tr>
             <td ><b>Brief Description<b></td>
-            <td >??</td>
+            <td >Approving, adding, removing and editing jobs</td>
         </tr>
         <tr>
             <td ><b>Actors<b></td>
-            <td >??</td>
+            <td >Admin</td>
         </tr>
         <tr>
             <td ><b>Preconditions<b></td>
-            <td >??</td>
+            <td >Admin must be logged-in</td>
         </tr>
         <tr>
             <td ><b>Basic Flow<b></td>
@@ -333,11 +333,11 @@
         </tr>
         <tr>
             <td ><b>Alternate Flows<b></td>
-            <td >??</td>
+            <td >Non</td>
         </tr>
         <tr>
             <td ><b>Post Conditions<b></td>
-            <td >??</td>
+            <td >The changes will be saved to the database</td>
         </tr>
     </tbody>
 </table>
@@ -375,7 +375,7 @@
         </tr>
         <tr>
             <td ><b>Post Conditions<b></td>
-            <td >The data will be saved in the database</td>
+            <td >The changes will be saved to the database</td>
         </tr>
     </tbody>
 </table>
