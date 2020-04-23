@@ -71,7 +71,7 @@
         </tr>
         <tr>
             <td ><b>Post Conditions<b></td>
-            <td >the system will enter him to his account</td>
+            <td >The system will enter him to his account</td>
         </tr>
     </tbody>
 </table>
