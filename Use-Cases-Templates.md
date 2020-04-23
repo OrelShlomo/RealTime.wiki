@@ -85,31 +85,31 @@
     <tbody>
         <tr>
             <td ><b>Name<b></td>
-            <td >Sign Up</td>
+            <td >Search For A Job</td>
         </tr>
         <tr>
             <td ><b>Brief Description<b></td>
-            <td >??</td>
+            <td >The jobseeker will enter a page with jobs offers, and will be able to apply for the job he wants, his application will transfer to the employer</td>
         </tr>
         <tr>
             <td ><b>Actors<b></td>
-            <td >??</td>
+            <td >The Jobseeker</td>
         </tr>
         <tr>
             <td ><b>Preconditions<b></td>
-            <td >??</td>
+            <td >The jobseeker must be logged in and verified by the admin </td>
         </tr>
         <tr>
             <td ><b>Basic Flow<b></td>
-            <td >A → B → C → D</td>
+            <td >The jobseeker finds a job offer that he likes to apply>press apply>get to a page to insert details and fill them as required and press submit>the details will transfer to the employer and the jobseeker gets to a screen with success message</td>
         </tr>
         <tr>
             <td ><b>Alternate Flows<b></td>
-            <td >??</td>
+            <td >The jobseeker inserts wrong/incomplete details and press submit>he will return to the same page with notes which fields he needs to fix</td>
         </tr>
         <tr>
             <td ><b>Post Conditions<b></td>
-            <td >??</td>
+            <td >The job seeker will return to the search for a job page, *and the job status will be saved </td>
         </tr>
     </tbody>
 </table>
