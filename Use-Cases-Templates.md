@@ -126,7 +126,7 @@
         </tr>
         <tr>
             <td ><b>Brief Description<b></td>
-            <td >The jobseeker will enter a page of the job application he chose, in this page he will have to fill his personal relevant details and apply for the job, his application will transfer to the employer.</td>
+            <td >The jobseeker will enter a page of the job application he chose, in this page he will have to fill his personal relevant details and apply for the job, his application will transfer to the employer</td>
         </tr>
         <tr>
             <td ><b>Actors<b></td>
@@ -166,7 +166,7 @@
         <tr>
             <td ><b>Brief Description<b></td>
             <td >The jobseeker can watch and manage the job applications that he applied.
-He can cancel the application or see its status.
+He can cancel the application or see its status
 </td>
         </tr>
         <tr>
@@ -179,11 +179,11 @@ He can cancel the application or see its status.
         </tr>
         <tr>
             <td ><b>Basic Flow<b></td>
-            <td >The jobseeker click on the main page ‘watch job applications’ → he click the specific job he wants to watch from the list of his applications → he able to see all the details, if he click ‘cancel application’ he will no longer will be applied for this job, and the employer will receive a message about it.</td>
+            <td >The jobseeker click on the main page ‘watch job applications’ → he click the specific job he wants to watch from the list of his applications → he able to see all the details, if he click ‘cancel application’ he will no longer will be applied for this job, and the employer will receive a message about it</td>
         </tr>
         <tr>
             <td ><b>Alternate Flows<b></td>
-            <td >The jobseeker just wants to see the application status, and click ‘back to main page’ to return to the main page.</td>
+            <td >The jobseeker just wants to see the application status, and click ‘back to main page’ to return to the main page</td>
         </tr>
         <tr>
             <td ><b>Post Conditions<b></td>
@@ -205,7 +205,7 @@ He can cancel the application or see its status.
         </tr>
         <tr>
             <td ><b>Brief Description<b></td>
-            <td >Registered users will be able to edit their profile: change their image / password and edit their details. </td>
+            <td >Registered users will be able to edit their profile: change their image / password and edit their details</td>
         </tr>
         <tr>
             <td ><b>Actors<b></td>
