@@ -143,7 +143,7 @@
         <tr>
             <td ><b>Alternate Flows<b></td>
             <td >1. The jobseeker inserts wrong/incomplete details and press submit>he will   return to the same page with notes which fields he needs to fix
-2. the jobseeker click back to previous page and so it does
+<br>2. The jobseeker click back to previous page and so it does
 </td>
         </tr>
         <tr>
