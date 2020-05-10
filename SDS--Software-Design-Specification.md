@@ -18,4 +18,3 @@ all the files will be saved on Firebase Storage, Files store structure:
 <ul>
   <li>/Images/ will store all the images that the users will upload to the website  </li>
 </ul>
-***
