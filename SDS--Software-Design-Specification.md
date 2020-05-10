@@ -14,7 +14,7 @@ All the data will be saved on Firebase Database. Data store structure:
   <li>/Job-Employee/ a table that connects between the 2 tables “Jobs” and “Employee” and the table attributes are the keys attributes of those tables: <b>Job id</b> ,<b> user id</b>.</li>
 </ul>  
 
-all the files will be saved on Firebase Storage, Files store structure:
+All the files will be saved on Firebase Storage, Files store structure:
 <ul>
   <li>/Images/ will store all the images that the users will upload to the website  </li>
 </ul>
