@@ -5,3 +5,7 @@
 ## Class Diagrams
 ![WhatsApp Image 2020-05-06 at 21 35 57](https://user-images.githubusercontent.com/63199727/81290594-0357a080-9071-11ea-816c-f7439346f6b5.jpeg)
 ***
+
+## Persistence
+
+***
