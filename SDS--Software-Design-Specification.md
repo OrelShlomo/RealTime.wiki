@@ -8,11 +8,11 @@
 
 ## Persistence
 All the data will be saved on Firebase Database. Data store structure:
-       •	/Job/ a table that stores all the jobs applications and their status and has the following attributes: Job id, employer name, company name, phone, email, job type, description and image.
+•	/Job/ a table that stores all the jobs applications and their status and has the following attributes: Job id, employer name, company name, phone, email, job type, description and image.
 
-       •	/Employee/ a table that stores all the employee users and their personal details and has the following attributes: user id, password, first name, last name, phone, email, birth-day , address, image, description and status.
+•	/Employee/ a table that stores all the employee users and their personal details and has the following attributes: user id, password, first name, last name, phone, email, birth-day , address, image, description and status.
 
-       •	/Job-Employee/ a table that connects between the 2 tables “Jobs” and “Employee” and the table attributes are the keys attributes of those tables: Job id , user id.
+•	/Job-Employee/ a table that connects between the 2 tables “Jobs” and “Employee” and the table attributes are the keys attributes of those tables: Job id , user id.
 
 
 ***
