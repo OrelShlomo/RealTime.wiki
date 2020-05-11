@@ -1,5 +1,5 @@
 ## Architecture Diagram
-![WhatsApp Image 2020-05-07 at 13 58 14](https://user-images.githubusercontent.com/63199727/81290531-eae78600-9070-11ea-9c23-eb573139c3a9.jpeg)
+![WhatsApp Image 2020-05-10 at 10 31 17](https://user-images.githubusercontent.com/63199727/81537827-77968a80-9376-11ea-9b54-1f785fc9bc1d.jpeg)
 
 ***
 ## Class Diagrams
