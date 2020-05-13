@@ -12,6 +12,7 @@ All the data will be saved on Firebase Database. Data store structure:
   <li>/Job/ a table that stores all the jobs applications and their status and has the following attributes: <b>Job id</b>, employer name, company name, phone, email, job type, description and image.<br></li>
   <li>/Employee/ a table that stores all the employee users and their personal details and has the following attributes: <b>user id</b>, password, first name, last name, phone, email, birth-day , address, image, description and status.<br></li>
   <li>/Job-Employee/ a table that connects between the 2 tables “Jobs” and “Employee” and the table attributes are the keys attributes of those tables: <b>Job id</b> ,<b> user id</b>.</li>
+  <li>/Employer/ a table that stores employer details and has the following attributes: first name,last name, phone, <b>email</b>, how you found us,company name,job type, employment length </li>
 </ul>  
 
 All the files will be saved on Firebase Storage, Files store structure:
